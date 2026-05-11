@@ -1,0 +1,339 @@
+{
+  "total_records": 33,
+  "matched": 12,
+  "missing": 21,
+  "batch_mismatch": 0,
+  "qty_mismatch": 0,
+  "details": [
+    {
+      "code": "",
+      "gtin": "",
+      "batch": "",
+      "location": "",
+      "status": "missing",
+      "expected_qty": 0,
+      "actual_qty": 0,
+      "delta": 0
+    },
+    {
+      "code": "",
+      "gtin": "",
+      "batch": "",
+      "location": "",
+      "status": "missing",
+      "expected_qty": 0,
+      "actual_qty": 0,
+      "delta": 0
+    },
+    {
+      "code": "",
+      "gtin": "12345678901235",
+      "batch": "BATCH003",
+      "location": "",
+      "status": "matched",
+      "expected_qty": 45,
+      "actual_qty": 45,
+      "delta": 0
+    },
+    {
+      "code": "",
+      "gtin": "12345678901235",
+      "batch": "BATCH003",
+      "location": "",
+      "status": "matched",
+      "expected_qty": 45,
+      "actual_qty": 45,
+      "delta": 0
+    },
+    {
+      "code": "",
+      "gtin": "12345678901236",
+      "batch": "BATCH004",
+      "location": "",
+      "status": "matched",
+      "expected_qty": 20,
+      "actual_qty": 20,
+      "delta": 0
+    },
+    {
+      "code": "",
+      "gtin": "12345678901237",
+      "batch": "BATCH005",
+      "location": "",
+      "status": "matched",
+      "expected_qty": 35,
+      "actual_qty": 35,
+      "delta": 0
+    },
+    {
+      "code": "",
+      "gtin": "12345678901237",
+      "batch": "BATCH005",
+      "location": "",
+      "status": "matched",
+      "expected_qty": 35,
+      "actual_qty": 35,
+      "delta": 0
+    },
+    {
+      "code": "",
+      "gtin": "12345678901238",
+      "batch": "BATCH006",
+      "location": "",
+      "status": "matched",
+      "expected_qty": 40,
+      "actual_qty": 40,
+      "delta": 0
+    },
+    {
+      "code": "",
+      "gtin": "12345678901238",
+      "batch": "BATCH006",
+      "location": "",
+      "status": "matched",
+      "expected_qty": 40,
+      "actual_qty": 40,
+      "delta": 0
+    },
+    {
+      "code": "",
+      "gtin": "12345678901239",
+      "batch": "BATCH007",
+      "location": "",
+      "status": "matched",
+      "expected_qty": 25,
+      "actual_qty": 25,
+      "delta": 0
+    },
+    {
+      "code": "",
+      "gtin": "12345678901230",
+      "batch": "BATCH008",
+      "location": "",
+      "status": "matched",
+      "expected_qty": 60,
+      "actual_qty": 60,
+      "delta": 0
+    },
+    {
+      "code": "",
+      "gtin": "12345678901230",
+      "batch": "BATCH008",
+      "location": "",
+      "status": "matched",
+      "expected_qty": 60,
+      "actual_qty": 60,
+      "delta": 0
+    },
+    {
+      "code": "",
+      "gtin": "12345678901231",
+      "batch": "BATCH009",
+      "location": "",
+      "status": "matched",
+      "expected_qty": 55,
+      "actual_qty": 55,
+      "delta": 0
+    },
+    {
+      "code": "",
+      "gtin": "12345678901231",
+      "batch": "BATCH009",
+      "location": "",
+      "status": "matched",
+      "expected_qty": 55,
+      "actual_qty": 55,
+      "delta": 0
+    },
+    {
+      "code": "",
+      "gtin": "",
+      "batch": "",
+      "location": "",
+      "status": "missing",
+      "expected_qty": 0,
+      "actual_qty": 0,
+      "delta": 0
+    },
+    {
+      "code": "",
+      "gtin": "",
+      "batch": "",
+      "location": "",
+      "status": "missing",
+      "expected_qty": 0,
+      "actual_qty": 0,
+      "delta": 0
+    },
+    {
+      "code": "",
+      "gtin": "",
+      "batch": "",
+      "location": "",
+      "status": "missing",
+      "expected_qty": 0,
+      "actual_qty": 0,
+      "delta": 0
+    },
+    {
+      "code": "",
+      "gtin": "",
+      "batch": "",
+      "location": "",
+      "status": "missing",
+      "expected_qty": 0,
+      "actual_qty": 0,
+      "delta": 0
+    },
+    {
+      "code": "",
+      "gtin": "",
+      "batch": "",
+      "location": "",
+      "status": "missing",
+      "expected_qty": 0,
+      "actual_qty": 0,
+      "delta": 0
+    },
+    {
+      "code": "",
+      "gtin": "",
+      "batch": "",
+      "location": "",
+      "status": "missing",
+      "expected_qty": 0,
+      "actual_qty": 0,
+      "delta": 0
+    },
+    {
+      "code": "",
+      "gtin": "12345678901234",
+      "batch": "BATCH001",
+      "location": "",
+      "status": "missing",
+      "expected_qty": 0,
+      "actual_qty": 50,
+      "delta": 50
+    },
+    {
+      "code": "",
+      "gtin": "12345678901234",
+      "batch": "BATCH002",
+      "location": "",
+      "status": "missing",
+      "expected_qty": 0,
+      "actual_qty": 30,
+      "delta": 30
+    },
+    {
+      "code": "",
+      "gtin": "12345678901232",
+      "batch": "BATCH010",
+      "location": "",
+      "status": "missing",
+      "expected_qty": 0,
+      "actual_qty": 30,
+      "delta": 30
+    },
+    {
+      "code": "",
+      "gtin": "12345678901233",
+      "batch": "BATCH011",
+      "location": "",
+      "status": "missing",
+      "expected_qty": 0,
+      "actual_qty": 45,
+      "delta": 45
+    },
+    {
+      "code": "",
+      "gtin": "12345678901234",
+      "batch": "BATCH012",
+      "location": "",
+      "status": "missing",
+      "expected_qty": 0,
+      "actual_qty": 20,
+      "delta": 20
+    },
+    {
+      "code": "",
+      "gtin": "12345678901234",
+      "batch": "BATCH013",
+      "location": "",
+      "status": "missing",
+      "expected_qty": 0,
+      "actual_qty": 15,
+      "delta": 15
+    },
+    {
+      "code": "",
+      "gtin": "12345678901238",
+      "batch": "BATCH014",
+      "location": "",
+      "status": "missing",
+      "expected_qty": 0,
+      "actual_qty": 50,
+      "delta": 50
+    },
+    {
+      "code": "",
+      "gtin": "12345678901239",
+      "batch": "BATCH015",
+      "location": "",
+      "status": "missing",
+      "expected_qty": 0,
+      "actual_qty": 30,
+      "delta": 30
+    },
+    {
+      "code": "",
+      "gtin": "12345678901236",
+      "batch": "BATCH016",
+      "location": "",
+      "status": "missing",
+      "expected_qty": 0,
+      "actual_qty": 25,
+      "delta": 25
+    },
+    {
+      "code": "",
+      "gtin": "12345678901237",
+      "batch": "BATCH017",
+      "location": "",
+      "status": "missing",
+      "expected_qty": 0,
+      "actual_qty": 40,
+      "delta": 40
+    },
+    {
+      "code": "",
+      "gtin": "12345678901235",
+      "batch": "BATCH018",
+      "location": "",
+      "status": "missing",
+      "expected_qty": 0,
+      "actual_qty": 55,
+      "delta": 55
+    },
+    {
+      "code": "",
+      "gtin": "12345678901233",
+      "batch": "BATCH019",
+      "location": "",
+      "status": "missing",
+      "expected_qty": 0,
+      "actual_qty": 35,
+      "delta": 35
+    },
+    {
+      "code": "",
+      "gtin": "12345678901231",
+      "batch": "BATCH020",
+      "location": "",
+      "status": "missing",
+      "expected_qty": 0,
+      "actual_qty": 20,
+      "delta": 20
+    }
+  ]
+}
